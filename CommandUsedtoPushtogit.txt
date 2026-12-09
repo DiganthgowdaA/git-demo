@@ -1,0 +1,239 @@
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+[ec2-user@ip-172-31-32-41 ~]$ sudo su -
+[root@ip-172-31-32-41 ~]# apt install git -y
+-bash: apt: command not found
+[root@ip-172-31-32-41 ~]# dnf install git -y
+Amazon Linux 2023 repository                                                                                                             83 MB/s |  94 MB     00:01    
+Amazon Linux 2023 Kernel Livepatch repository                                                                                           1.2 MB/s | 122 kB     00:00    
+Dependencies resolved.
+========================================================================================================================================================================
+ Package                                   Architecture                    Version                                           Repository                            Size
+========================================================================================================================================================================
+Installing:
+ git                                       x86_64                          2.50.1-1.amzn2023.0.2                             amazonlinux                           50 k
+Installing dependencies:
+ git-core                                  x86_64                          2.50.1-1.amzn2023.0.2                             amazonlinux                          4.9 M
+ git-core-doc                              noarch                          2.50.1-1.amzn2023.0.2                             amazonlinux                          2.8 M
+ perl-Error                                noarch                          1:0.17030-2.amzn2023.0.1                          amazonlinux                           42 k
+ perl-File-Find                            noarch                          1.37-477.amzn2023.0.11                            amazonlinux                           26 k
+ perl-Git                                  noarch                          2.50.1-1.amzn2023.0.2                             amazonlinux                           38 k
+ perl-TermReadKey                          x86_64                          2.38-9.amzn2023.0.3                               amazonlinux                           36 k
+ perl-lib                                  x86_64                          0.65-477.amzn2023.0.11                            amazonlinux                           15 k
+
+Transaction Summary
+========================================================================================================================================================================
+Install  8 Packages
+
+Total download size: 8.0 M
+Installed size: 41 M
+Downloading Packages:
+(1/8): git-2.50.1-1.amzn2023.0.2.x86_64.rpm                                                                                             1.9 MB/s |  50 kB     00:00    
+(2/8): git-core-doc-2.50.1-1.amzn2023.0.2.noarch.rpm                                                                                     55 MB/s | 2.8 MB     00:00    
+(3/8): perl-Error-0.17030-2.amzn2023.0.1.noarch.rpm                                                                                     1.4 MB/s |  42 kB     00:00    
+(4/8): git-core-2.50.1-1.amzn2023.0.2.x86_64.rpm                                                                                         60 MB/s | 4.9 MB     00:00    
+(5/8): perl-File-Find-1.37-477.amzn2023.0.11.noarch.rpm                                                                                 810 kB/s |  26 kB     00:00    
+(6/8): perl-Git-2.50.1-1.amzn2023.0.2.noarch.rpm                                                                                        1.2 MB/s |  38 kB     00:00    
+(7/8): perl-TermReadKey-2.38-9.amzn2023.0.3.x86_64.rpm                                                                                  1.4 MB/s |  36 kB     00:00    
+(8/8): perl-lib-0.65-477.amzn2023.0.11.x86_64.rpm                                                                                       657 kB/s |  15 kB     00:00    
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Total                                                                                                                                    52 MB/s | 8.0 MB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                                                                                                                1/1 
+  Installing       : git-core-2.50.1-1.amzn2023.0.2.x86_64                                                                                                          1/8 
+  Installing       : git-core-doc-2.50.1-1.amzn2023.0.2.noarch                                                                                                      2/8 
+  Installing       : perl-lib-0.65-477.amzn2023.0.11.x86_64                                                                                                         3/8 
+  Installing       : perl-TermReadKey-2.38-9.amzn2023.0.3.x86_64                                                                                                    4/8 
+  Installing       : perl-File-Find-1.37-477.amzn2023.0.11.noarch                                                                                                   5/8 
+  Installing       : perl-Error-1:0.17030-2.amzn2023.0.1.noarch                                                                                                     6/8 
+  Installing       : perl-Git-2.50.1-1.amzn2023.0.2.noarch                                                                                                          7/8 
+  Installing       : git-2.50.1-1.amzn2023.0.2.x86_64                                                                                                               8/8 
+  Running scriptlet: git-2.50.1-1.amzn2023.0.2.x86_64                                                                                                               8/8 
+  Verifying        : git-2.50.1-1.amzn2023.0.2.x86_64                                                                                                               1/8 
+  Verifying        : git-core-2.50.1-1.amzn2023.0.2.x86_64                                                                                                          2/8 
+  Verifying        : git-core-doc-2.50.1-1.amzn2023.0.2.noarch                                                                                                      3/8 
+  Verifying        : perl-Error-1:0.17030-2.amzn2023.0.1.noarch                                                                                                     4/8 
+  Verifying        : perl-File-Find-1.37-477.amzn2023.0.11.noarch                                                                                                   5/8 
+  Verifying        : perl-Git-2.50.1-1.amzn2023.0.2.noarch                                                                                                          6/8 
+  Verifying        : perl-TermReadKey-2.38-9.amzn2023.0.3.x86_64                                                                                                    7/8 
+  Verifying        : perl-lib-0.65-477.amzn2023.0.11.x86_64                                                                                                         8/8 
+
+Installed:
+  git-2.50.1-1.amzn2023.0.2.x86_64                        git-core-2.50.1-1.amzn2023.0.2.x86_64                    git-core-doc-2.50.1-1.amzn2023.0.2.noarch            
+  perl-Error-1:0.17030-2.amzn2023.0.1.noarch              perl-File-Find-1.37-477.amzn2023.0.11.noarch             perl-Git-2.50.1-1.amzn2023.0.2.noarch                
+  perl-TermReadKey-2.38-9.amzn2023.0.3.x86_64             perl-lib-0.65-477.amzn2023.0.11.x86_64                  
+
+Complete!
+[root@ip-172-31-32-41 ~]# git -v
+git version 2.50.1
+[root@ip-172-31-32-41 ~]# mkdir test
+[root@ip-172-31-32-41 ~]# cd test
+[root@ip-172-31-32-41 test]# touch text
+[root@ip-172-31-32-41 test]# nano text
+[root@ip-172-31-32-41 test]# cat text
+Welcome to Cloud Synergy, but you are late for class...
+[root@ip-172-31-32-41 test]# git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint:   git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint:   git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /root/test/.git/
+[root@ip-172-31-32-41 test]# git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        text
+
+nothing added to commit but untracked files present (use "git add" to track)
+[root@ip-172-31-32-41 test]# git add .
+[root@ip-172-31-32-41 test]# git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   text
+
+[root@ip-172-31-32-41 test]# git commit -m "Initial commit"
+[master (root-commit) c07d33b] Initial commit
+ Committer: root <root@ip-172-31-32-41.ap-south-1.compute.internal>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+)
+ create mode 100644 text
+[root@ip-172-31-32-41 test]# git log
+commit c07d33b80944a37605fdcfae25e894563a40f3e7 (HEAD -> master)
+Author: root <root@ip-172-31-32-41.ap-south-1.compute.internal>
+Date:   Wed Dec 9 11:24:34 2026 +0000
+
+    Initial commit
+[root@ip-172-31-32-41 test]# 
+[root@ip-172-31-32-41 test]# git branch
+* master
+[root@ip-172-31-32-41 test]# git branch -m main
+[root@ip-172-31-32-41 test]# git branch
+* main
+[root@ip-172-31-32-41 test]# git remote add origin https://github.com/DiganthgowdaA/git-demo.git
+[root@ip-172-31-32-41 test]# git push -u origin main
+Username for 'https://github.com': DiganthgowdaA
+Password for 'https://DiganthgowdaA@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/DiganthgowdaA/git-demo.git/'
+[root@ip-172-31-32-41 test]# git push -u origin main
+Username for 'https://github.com': DiganthgowdaA
+Password for 'https://DiganthgowdaA@github.com': 
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 279 bytes | 279.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/DiganthgowdaA/git-demo.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+[root@ip-172-31-32-41 test]# git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+[root@ip-172-31-32-41 test]# git log
+commit c07d33b80944a37605fdcfae25e894563a40f3e7 (HEAD -> main, origin/main)
+Author: root <root@ip-172-31-32-41.ap-south-1.compute.internal>
+Date:   Wed Dec 9 11:24:34 2026 +0000
+
+    Initial commit
+[root@ip-172-31-32-41 test]# nano text
+[root@ip-172-31-32-41 test]# cat text
+Welcome to Cloud Synergy, but you are late for class...
+Diganth, U are not Allowed for today's class..
+[root@ip-172-31-32-41 test]# git add .
+[root@ip-172-31-32-41 test]# git commit -m "Second Commit"
+[main 95fa544] Second Commit
+ Committer: root <root@ip-172-31-32-41.ap-south-1.compute.internal>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+)
+[root@ip-172-31-32-41 test]# git log
+commit 95fa54420466a93fb9b84ef02ba3468670994804 (HEAD -> main)
+Author: root <root@ip-172-31-32-41.ap-south-1.compute.internal>
+Date:   Wed Dec 9 11:32:35 2026 +0000
+
+    Second Commit
+
+commit c07d33b80944a37605fdcfae25e894563a40f3e7 (origin/main)
+Author: root <root@ip-172-31-32-41.ap-south-1.compute.internal>
+Date:   Wed Dec 9 11:24:34 2026 +0000
+
+    Initial commit
+[root@ip-172-31-32-41 test]# git push origin
+Username for 'https://github.com': DiganthgowdaA
+Password for 'https://DiganthgowdaA@github.com': 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 341 bytes | 341.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/DiganthgowdaA/git-demo.git
+   c07d33b..95fa544  main -> main
+[root@ip-172-31-32-41 test]# git clone https://github.com/DiganthgowdaA/git-demo.git
+Cloning into 'git-demo'...
+remote: Enumerating objects: 6, done.
+remote: Counting objects: 100% (6/6), done.
+remote: Compressing objects: 100% (4/4), done.
+remote: Total 6 (delta 2), reused 4 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (6/6), done.
+Resolving deltas: 100% (2/2), done.
+[root@ip-172-31-32-41 test]# ls 
+git-demo  text
+[root@ip-172-31-32-41 test]# cd git-demo
+[root@ip-172-31-32-41 git-demo]# ls
+text
+[root@ip-172-31-32-41 git-demo]# cat text
+Welcome to Cloud Synergy, but you are late for class...
+Diganth, U are not Allowed for today's class..
+[root@ip-172-31-32-41 git-demo]# 
